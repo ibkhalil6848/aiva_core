@@ -1,0 +1,39 @@
+{
+    "unknown": "Unknown Person",
+    "0001": {
+        "id": "0001",
+        "name": "Khadija Mahmud",
+        "nickname": "Deejah",
+        "title": "",
+        "role": "",
+        "phone_number": "",
+        "email": ""
+    },
+    "admin": {
+        "id": "admin",
+        "name": "Ibrahim Mahmud",
+        "nickname": "I.B.",
+        "title": "Sir",
+        "role": "admin",
+        "phone_number": "22349164916848",
+        "email": "itguy8322@gmail.com",
+        "gender": "Male",
+        "nationality": "Nigeria",
+        "state": "Kano",
+        "address": "143 Unguwar Fulani, Naibawa Yanlemo, Zaira Road, Kano.",
+        "institutional_qualification": "Bsc. Computer Science",
+        "profession": "Full-Stack Developer",
+        "instiitute_attended": "Bayero University, Kano",
+        "skills": [
+            "Mobile App Developer",
+            "Web Developer",
+            "Machine Learning",
+            "Full Stack"
+        ]
+    },
+    "Ibrahim_M": {
+        "id": "Ibrahim_M",
+        "name": "Ibrahim Mahmud",
+        "role": "user"
+    }
+}

@@ -1,0 +1,25 @@
+{
+    "init": {
+        "autonomous": false,
+        "face_recognition": true,
+        "shutdown": false
+    },
+    "jarvis_core": {
+        "api_url": "",
+        "api_key": "faf9e5877af5462195401d6e493d7a1a._K9ofd07eQGrshQvtGKUaM9C",
+        "model": "",
+        "email": "itguy.data@gmail.com",
+        "password": "tzojbiyhqicdvzza"
+    },
+    "paths":{
+        "system_state": "autonomy_state.json",
+        "system_log": "autonomy_audit.log",
+        "face_dataset": "dataset",
+        "user_info": "user_info/user_infos.json",
+        "messages_history": "messages.json",
+        "models": {
+            "frs_model": "",
+            "t_model": "model/models/embeddings.pkl"
+        }
+    }
+}

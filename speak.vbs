@@ -1,0 +1,2 @@
+Set Speak=CreateObject("sapi.spvoice")
+Speak.Speak "The Windows Image Viewer project isn’t currently running; no related process (Flutter, Chrome, or its executable) appears in the task list. Let me know if you’d like to start it again."

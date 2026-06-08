@@ -1,0 +1,75 @@
+{
+  "user_personal_details": {
+    "fullname": {
+      "value": "Ibrahim Mahmud"
+    },
+    "nickname": {
+      "value": "I.B."
+    },
+    "title": {
+      "value": "Sir"
+    },
+    "city": {
+      "value": "Abuja"
+    }
+  },
+  "language": {
+    "value": "Arabic, Vietnamese, English"
+  },
+  "notes": {
+    "role": {
+      "value": "admin"
+    },
+    "id": {
+      "value": "admin"
+    },
+    "creator_details": {
+      "value": "Full-Stack Developer with a BSc in Computer Science from Bayero University, Kano"
+    },
+    "birthday_reminder": {
+      "value": "send message to mom informing her that tomorrow is my birthday"
+    },
+    "job": {
+      "value": "admin"
+    },
+    "birthday": {
+      "value": "tomorrow"
+    }
+  },
+  "relationships": {
+    "creator_of": {
+      "value": "AIVA"
+    },
+    "mother": {
+      "value": "mom"
+    }
+  },
+  "rules": {
+    "address": {
+      "value": "Sir"
+    },
+    "addressing": {
+      "value": "Sir"
+    },
+    "video_playback_control": {
+      "value": "never ever use browser control to play online videos until explicitly told"
+    },
+    "default_video_playback_method": {
+      "value": "use media_control"
+    },
+    "do_not_respond": {
+      "value": "Do not respond to Face Recognition Update messages"
+    },
+    "subsequent_recognitions": {
+      "value": "Do not respond if less than 1 minute has passed since the previous recognition"
+    }
+  },
+  "preferences": {
+    "video_genre": {
+      "value": "cartoon"
+    },
+    "movie_trailers": {
+      "value": "wants to watch animation movie trailers"
+    }
+  }
+}

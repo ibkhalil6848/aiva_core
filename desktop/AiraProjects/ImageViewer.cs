@@ -1,0 +1,1 @@
+'windows_image_viewer' was successfully created, sir. The project is saved at C:\Users\Ibrahim\Desktop\AivaProjects\windows_image_viewer — you can open it in VSCode and check manually.
